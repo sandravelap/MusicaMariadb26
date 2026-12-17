@@ -1,0 +1,86 @@
+[
+  {
+    "nombre_artistico": "C. Tangana",
+    "pais_origen": "España",
+    "genero_principal": "Pop Urbano",
+    "oyentes_mensuales": 11500000,
+    "verificado": true
+  },
+  {
+    "nombre_artistico": "Aitana",
+    "pais_origen": "España",
+    "genero_principal": "Pop",
+    "oyentes_mensuales": 10200000,
+    "verificado": true
+  },
+  {
+    "nombre_artistico": "Bizarrap",
+    "pais_origen": "Argentina",
+    "genero_principal": "Electrónica Urbana",
+    "oyentes_mensuales": 24000000,
+    "verificado": true
+  },
+  {
+    "nombre_artistico": "Bad Bunny",
+    "pais_origen": "Puerto Rico",
+    "genero_principal": "Reggaeton",
+    "oyentes_mensuales": 65000000,
+    "verificado": true
+  },
+  {
+    "nombre_artistico": "Karol G",
+    "pais_origen": "Colombia",
+    "genero_principal": "Reggaeton",
+    "oyentes_mensuales": 52000000,
+    "verificado": true
+  },
+  {
+    "nombre_artistico": "Dua Lipa",
+    "pais_origen": "Reino Unido",
+    "genero_principal": "Pop",
+    "oyentes_mensuales": 68000000,
+    "verificado": true
+  },
+  {
+    "nombre_artistico": "Arctic Monkeys",
+    "pais_origen": "Reino Unido",
+    "genero_principal": "Indie Rock",
+    "oyentes_mensuales": 49000000,
+    "verificado": true
+  },
+  {
+    "nombre_artistico": "Viva Suecia",
+    "pais_origen": "España",
+    "genero_principal": "Indie Rock",
+    "oyentes_mensuales": 1200000,
+    "verificado": true
+  },
+  {
+    "nombre_artistico": "Nathy Peluso",
+    "pais_origen": "Argentina",
+    "genero_principal": "Fusión Urbana",
+    "oyentes_mensuales": 6800000,
+    "verificado": true
+  },
+  {
+    "nombre_artistico": "Fred again..",
+    "pais_origen": "Reino Unido",
+    "genero_principal": "Electrónica",
+    "oyentes_mensuales": 15400000,
+    "verificado": true
+  },
+  {
+    "nombre_artistico": "Los Claveles",
+    "pais_origen": "España",
+    "genero_principal": "Indie Pop",
+    "oyentes_mensuales": 45000,
+    "verificado": false
+  },
+  {
+    "nombre_artistico": "Sílvia Pérez Cruz",
+    "pais_origen": "España",
+    "genero_principal": "Folk / Jazz",
+    "oyentes_mensuales": 820000,
+    "verificado": true
+  }
+]
